@@ -1,5 +1,5 @@
 {% set name = "infomeasure" %}
-{% set version = "0.6.3" %}
+{% set version = "0.6.4" %}
 {% set python_min = "3.10" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/infomeasure-{{ version }}.tar.gz
-  sha256: 2bbdfad86e23f91af788ee36f13d94b6de85c5105266a21247c87e91a96f64ea
+  sha256: f3225d2613a31685f73653fefe45a696aa7b4ce5adf12c7034e0e7c1b4f649c2
 
 build:
   noarch: python
